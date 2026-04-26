@@ -2,6 +2,6 @@
   "@type": "cadaide:plugin",
   "id": "app.cadaide.lang.python",
   "name": "Python language support",
-  "repository": "https://github.com/Cadaide/plug-lang-python",
+  "package": "https://github.com/Cadaide/plug-lang-python/archive/refs/heads/main.zip",
   "entrypoint": "src/module.ts"
 }
