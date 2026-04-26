@@ -1,0 +1,5 @@
+{
+  "@type": "cadaide:plugin",
+  "id": "app.cadaide.lang.python",
+  "name": "Python language support",
+}
